@@ -1,0 +1,42 @@
+Traceback (most recent call last):
+  File "/home/s3994406/thesis/code/vit-representation-analysis/scripts/test_visual_extraction.py", line 115, in <module>
+    main(args.checkpoint, args.image)
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/s3994406/thesis/code/vit-representation-analysis/scripts/test_visual_extraction.py", line 24, in main
+    model = SteerViT.from_pretrained(
+  File "/home/s3994406/thesis/code/SteerViT/src/steervit/model.py", line 68, in from_pretrained
+    ckpt_path = hf_hub_download(
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1077, in _hf_hub_download_to_cache_dir
+    (url_to_download, etag, commit_hash, expected_size, xet_file_data, head_call_error) = _get_metadata_or_catch_error(
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1550, in _get_metadata_or_catch_error
+    metadata = get_hf_file_metadata(
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1467, in get_hf_file_metadata
+    r = _request_wrapper(
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 283, in _request_wrapper
+    response = _request_wrapper(
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 306, in _request_wrapper
+    response = http_backoff(method=method, url=url, **params)
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/huggingface_hub/utils/_http.py", line 307, in http_backoff
+    response = session.request(method=method, url=url, **kwargs)
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/huggingface_hub/utils/_http.py", line 96, in send
+    return super().send(request, *args, **kwargs)
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/urllib3/connectionpool.py", line 773, in urlopen
+    conn = self._get_conn(timeout=pool_timeout)
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/urllib3/connectionpool.py", line 298, in _get_conn
+    return conn or self._new_conn()
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/urllib3/connectionpool.py", line 1089, in _new_conn
+    raise ImportError(
+ImportError: Can't connect to HTTPS URL because the SSL module is not available.
