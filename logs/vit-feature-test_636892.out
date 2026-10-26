@@ -1,5 +1,0 @@
-=== ENVIRONMENT ===
-Node: hpc-node31
-Python: /home/s3994406/thesis/venvs/steervit/bin/python
-=== FEATURE EXTRACTION ===
-Device: cuda

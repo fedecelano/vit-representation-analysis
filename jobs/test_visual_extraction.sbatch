@@ -32,4 +32,4 @@ echo "Hugging Face cache: $HF_HOME"
 echo "=== FEATURE EXTRACTION ==="
 python scripts/test_visual_extraction.py \
     --checkpoint steervit_dinov2_base.pth \
-    --image "$HOME/thesis/data/gqa_sample/images/1.jpg"
+    --image "$HOME/thesis/data/gqa_probing_5k/images/train/19.jpg"

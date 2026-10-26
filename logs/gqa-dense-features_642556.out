@@ -1,0 +1,11 @@
+Resume: 0/10 images already committed in 0 shards
+Extracted 2/10 images (committed 0)
+Extracted 4/10 images (committed 0)
+Extracted 6/10 images (committed 0)
+Extracted 8/10 images (committed 0)
+Extracted 10/10 images (committed 0)
+Committed shard_000000: 10 images
+Extraction completed: 10 images
+Validated shard_000000.safetensors: 10 images
+Validated 10/10 images
+Validation passed

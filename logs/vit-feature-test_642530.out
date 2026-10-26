@@ -1,0 +1,11 @@
+=== ENVIRONMENT ===
+Node: ctit085
+Python: /home/s3994406/thesis/venvs/steervit/bin/python
+Hugging Face cache: /home/s3994406/thesis/models/huggingface
+=== FEATURE EXTRACTION ===
+Device: cuda
+Layers: ['L0', 'L1', 'L2', 'L3', 'L4', 'L5', 'L6', 'L7', 'L8', 'L9', 'L10', 'L11', 'L12', 'Final']
+All layer features: (1, 14, 577, 768)
+Final model output: (1, 577, 768)
+Max difference (norm(L12), final): 0.0
+Layer extraction validation passed!
