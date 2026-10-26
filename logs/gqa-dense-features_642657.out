@@ -1,0 +1,386 @@
+TIMING model_load_s=111.40
+TIMING resume_verification_s=0.01
+Resume: 0/1000 images already committed in 0 shards
+Extracted 4/1000 images (committed 0)
+Extracted 8/1000 images (committed 0)
+Extracted 12/1000 images (committed 0)
+Committed shard_000000: 16 images
+Extracted 16/1000 images (committed 16)
+Extracted 20/1000 images (committed 16)
+Extracted 24/1000 images (committed 16)
+Extracted 28/1000 images (committed 16)
+Committed shard_000001: 16 images
+Extracted 32/1000 images (committed 32)
+Extracted 36/1000 images (committed 32)
+Extracted 40/1000 images (committed 32)
+Extracted 44/1000 images (committed 32)
+Committed shard_000002: 16 images
+Extracted 48/1000 images (committed 48)
+Extracted 52/1000 images (committed 48)
+Extracted 56/1000 images (committed 48)
+Extracted 60/1000 images (committed 48)
+Committed shard_000003: 16 images
+Extracted 64/1000 images (committed 64)
+Extracted 68/1000 images (committed 64)
+Extracted 72/1000 images (committed 64)
+Extracted 76/1000 images (committed 64)
+Committed shard_000004: 16 images
+Extracted 80/1000 images (committed 80)
+Extracted 84/1000 images (committed 80)
+Extracted 88/1000 images (committed 80)
+Extracted 92/1000 images (committed 80)
+Committed shard_000005: 16 images
+Extracted 96/1000 images (committed 96)
+Extracted 100/1000 images (committed 96)
+Extracted 104/1000 images (committed 96)
+Extracted 108/1000 images (committed 96)
+Committed shard_000006: 16 images
+Extracted 112/1000 images (committed 112)
+Extracted 116/1000 images (committed 112)
+Extracted 120/1000 images (committed 112)
+Extracted 124/1000 images (committed 112)
+Committed shard_000007: 16 images
+Extracted 128/1000 images (committed 128)
+Extracted 132/1000 images (committed 128)
+Extracted 136/1000 images (committed 128)
+Extracted 140/1000 images (committed 128)
+Committed shard_000008: 16 images
+Extracted 144/1000 images (committed 144)
+Extracted 148/1000 images (committed 144)
+Extracted 152/1000 images (committed 144)
+Extracted 156/1000 images (committed 144)
+Committed shard_000009: 16 images
+Extracted 160/1000 images (committed 160)
+Extracted 164/1000 images (committed 160)
+Extracted 168/1000 images (committed 160)
+Extracted 172/1000 images (committed 160)
+Committed shard_000010: 16 images
+Extracted 176/1000 images (committed 176)
+Extracted 180/1000 images (committed 176)
+Extracted 184/1000 images (committed 176)
+Extracted 188/1000 images (committed 176)
+Committed shard_000011: 16 images
+Extracted 192/1000 images (committed 192)
+Extracted 196/1000 images (committed 192)
+Extracted 200/1000 images (committed 192)
+Extracted 204/1000 images (committed 192)
+Committed shard_000012: 16 images
+Extracted 208/1000 images (committed 208)
+Extracted 212/1000 images (committed 208)
+Extracted 216/1000 images (committed 208)
+Extracted 220/1000 images (committed 208)
+Committed shard_000013: 16 images
+Extracted 224/1000 images (committed 224)
+Extracted 228/1000 images (committed 224)
+Extracted 232/1000 images (committed 224)
+Extracted 236/1000 images (committed 224)
+Committed shard_000014: 16 images
+Extracted 240/1000 images (committed 240)
+Extracted 244/1000 images (committed 240)
+Extracted 248/1000 images (committed 240)
+Extracted 252/1000 images (committed 240)
+Committed shard_000015: 16 images
+Extracted 256/1000 images (committed 256)
+Extracted 260/1000 images (committed 256)
+Extracted 264/1000 images (committed 256)
+Extracted 268/1000 images (committed 256)
+Committed shard_000016: 16 images
+Extracted 272/1000 images (committed 272)
+Extracted 276/1000 images (committed 272)
+Extracted 280/1000 images (committed 272)
+Extracted 284/1000 images (committed 272)
+Committed shard_000017: 16 images
+Extracted 288/1000 images (committed 288)
+Extracted 292/1000 images (committed 288)
+Extracted 296/1000 images (committed 288)
+Extracted 300/1000 images (committed 288)
+Committed shard_000018: 16 images
+Extracted 304/1000 images (committed 304)
+Extracted 308/1000 images (committed 304)
+Extracted 312/1000 images (committed 304)
+Extracted 316/1000 images (committed 304)
+Committed shard_000019: 16 images
+Extracted 320/1000 images (committed 320)
+Extracted 324/1000 images (committed 320)
+Extracted 328/1000 images (committed 320)
+Extracted 332/1000 images (committed 320)
+Committed shard_000020: 16 images
+Extracted 336/1000 images (committed 336)
+Extracted 340/1000 images (committed 336)
+Extracted 344/1000 images (committed 336)
+Extracted 348/1000 images (committed 336)
+Committed shard_000021: 16 images
+Extracted 352/1000 images (committed 352)
+Extracted 356/1000 images (committed 352)
+Extracted 360/1000 images (committed 352)
+Extracted 364/1000 images (committed 352)
+Committed shard_000022: 16 images
+Extracted 368/1000 images (committed 368)
+Extracted 372/1000 images (committed 368)
+Extracted 376/1000 images (committed 368)
+Extracted 380/1000 images (committed 368)
+Committed shard_000023: 16 images
+Extracted 384/1000 images (committed 384)
+Extracted 388/1000 images (committed 384)
+Extracted 392/1000 images (committed 384)
+Extracted 396/1000 images (committed 384)
+Committed shard_000024: 16 images
+Extracted 400/1000 images (committed 400)
+Extracted 404/1000 images (committed 400)
+Extracted 408/1000 images (committed 400)
+Extracted 412/1000 images (committed 400)
+Committed shard_000025: 16 images
+Extracted 416/1000 images (committed 416)
+Extracted 420/1000 images (committed 416)
+Extracted 424/1000 images (committed 416)
+Extracted 428/1000 images (committed 416)
+Committed shard_000026: 16 images
+Extracted 432/1000 images (committed 432)
+Extracted 436/1000 images (committed 432)
+Extracted 440/1000 images (committed 432)
+Extracted 444/1000 images (committed 432)
+Committed shard_000027: 16 images
+Extracted 448/1000 images (committed 448)
+Extracted 452/1000 images (committed 448)
+Extracted 456/1000 images (committed 448)
+Extracted 460/1000 images (committed 448)
+Committed shard_000028: 16 images
+Extracted 464/1000 images (committed 464)
+Extracted 468/1000 images (committed 464)
+Extracted 472/1000 images (committed 464)
+Extracted 476/1000 images (committed 464)
+Committed shard_000029: 16 images
+Extracted 480/1000 images (committed 480)
+Extracted 484/1000 images (committed 480)
+Extracted 488/1000 images (committed 480)
+Extracted 492/1000 images (committed 480)
+Committed shard_000030: 16 images
+Extracted 496/1000 images (committed 496)
+Extracted 500/1000 images (committed 496)
+Extracted 504/1000 images (committed 496)
+Extracted 508/1000 images (committed 496)
+Committed shard_000031: 16 images
+Extracted 512/1000 images (committed 512)
+Extracted 516/1000 images (committed 512)
+Extracted 520/1000 images (committed 512)
+Extracted 524/1000 images (committed 512)
+Committed shard_000032: 16 images
+Extracted 528/1000 images (committed 528)
+Extracted 532/1000 images (committed 528)
+Extracted 536/1000 images (committed 528)
+Extracted 540/1000 images (committed 528)
+Committed shard_000033: 16 images
+Extracted 544/1000 images (committed 544)
+Extracted 548/1000 images (committed 544)
+Extracted 552/1000 images (committed 544)
+Extracted 556/1000 images (committed 544)
+Committed shard_000034: 16 images
+Extracted 560/1000 images (committed 560)
+Extracted 564/1000 images (committed 560)
+Extracted 568/1000 images (committed 560)
+Extracted 572/1000 images (committed 560)
+Committed shard_000035: 16 images
+Extracted 576/1000 images (committed 576)
+Extracted 580/1000 images (committed 576)
+Extracted 584/1000 images (committed 576)
+Extracted 588/1000 images (committed 576)
+Committed shard_000036: 16 images
+Extracted 592/1000 images (committed 592)
+Extracted 596/1000 images (committed 592)
+Extracted 600/1000 images (committed 592)
+Extracted 604/1000 images (committed 592)
+Committed shard_000037: 16 images
+Extracted 608/1000 images (committed 608)
+Extracted 612/1000 images (committed 608)
+Extracted 616/1000 images (committed 608)
+Extracted 620/1000 images (committed 608)
+Committed shard_000038: 16 images
+Extracted 624/1000 images (committed 624)
+Extracted 628/1000 images (committed 624)
+Extracted 632/1000 images (committed 624)
+Extracted 636/1000 images (committed 624)
+Committed shard_000039: 16 images
+Extracted 640/1000 images (committed 640)
+Extracted 644/1000 images (committed 640)
+Extracted 648/1000 images (committed 640)
+Extracted 652/1000 images (committed 640)
+Committed shard_000040: 16 images
+Extracted 656/1000 images (committed 656)
+Extracted 660/1000 images (committed 656)
+Extracted 664/1000 images (committed 656)
+Extracted 668/1000 images (committed 656)
+Committed shard_000041: 16 images
+Extracted 672/1000 images (committed 672)
+Extracted 676/1000 images (committed 672)
+Extracted 680/1000 images (committed 672)
+Extracted 684/1000 images (committed 672)
+Committed shard_000042: 16 images
+Extracted 688/1000 images (committed 688)
+Extracted 692/1000 images (committed 688)
+Extracted 696/1000 images (committed 688)
+Extracted 700/1000 images (committed 688)
+Committed shard_000043: 16 images
+Extracted 704/1000 images (committed 704)
+Extracted 708/1000 images (committed 704)
+Extracted 712/1000 images (committed 704)
+Extracted 716/1000 images (committed 704)
+Committed shard_000044: 16 images
+Extracted 720/1000 images (committed 720)
+Extracted 724/1000 images (committed 720)
+Extracted 728/1000 images (committed 720)
+Extracted 732/1000 images (committed 720)
+Committed shard_000045: 16 images
+Extracted 736/1000 images (committed 736)
+Extracted 740/1000 images (committed 736)
+Extracted 744/1000 images (committed 736)
+Extracted 748/1000 images (committed 736)
+Committed shard_000046: 16 images
+Extracted 752/1000 images (committed 752)
+Extracted 756/1000 images (committed 752)
+Extracted 760/1000 images (committed 752)
+Extracted 764/1000 images (committed 752)
+Committed shard_000047: 16 images
+Extracted 768/1000 images (committed 768)
+Extracted 772/1000 images (committed 768)
+Extracted 776/1000 images (committed 768)
+Extracted 780/1000 images (committed 768)
+Committed shard_000048: 16 images
+Extracted 784/1000 images (committed 784)
+Extracted 788/1000 images (committed 784)
+Extracted 792/1000 images (committed 784)
+Extracted 796/1000 images (committed 784)
+Committed shard_000049: 16 images
+Extracted 800/1000 images (committed 800)
+Extracted 804/1000 images (committed 800)
+Extracted 808/1000 images (committed 800)
+Extracted 812/1000 images (committed 800)
+Committed shard_000050: 16 images
+Extracted 816/1000 images (committed 816)
+Extracted 820/1000 images (committed 816)
+Extracted 824/1000 images (committed 816)
+Extracted 828/1000 images (committed 816)
+Committed shard_000051: 16 images
+Extracted 832/1000 images (committed 832)
+Extracted 836/1000 images (committed 832)
+Extracted 840/1000 images (committed 832)
+Extracted 844/1000 images (committed 832)
+Committed shard_000052: 16 images
+Extracted 848/1000 images (committed 848)
+Extracted 852/1000 images (committed 848)
+Extracted 856/1000 images (committed 848)
+Extracted 860/1000 images (committed 848)
+Committed shard_000053: 16 images
+Extracted 864/1000 images (committed 864)
+Extracted 868/1000 images (committed 864)
+Extracted 872/1000 images (committed 864)
+Extracted 876/1000 images (committed 864)
+Committed shard_000054: 16 images
+Extracted 880/1000 images (committed 880)
+Extracted 884/1000 images (committed 880)
+Extracted 888/1000 images (committed 880)
+Extracted 892/1000 images (committed 880)
+Committed shard_000055: 16 images
+Extracted 896/1000 images (committed 896)
+Extracted 900/1000 images (committed 896)
+Extracted 904/1000 images (committed 896)
+Extracted 908/1000 images (committed 896)
+Committed shard_000056: 16 images
+Extracted 912/1000 images (committed 912)
+Extracted 916/1000 images (committed 912)
+Extracted 920/1000 images (committed 912)
+Extracted 924/1000 images (committed 912)
+Committed shard_000057: 16 images
+Extracted 928/1000 images (committed 928)
+Extracted 932/1000 images (committed 928)
+Extracted 936/1000 images (committed 928)
+Extracted 940/1000 images (committed 928)
+Committed shard_000058: 16 images
+Extracted 944/1000 images (committed 944)
+Extracted 948/1000 images (committed 944)
+Extracted 952/1000 images (committed 944)
+Extracted 956/1000 images (committed 944)
+Committed shard_000059: 16 images
+Extracted 960/1000 images (committed 960)
+Extracted 964/1000 images (committed 960)
+Extracted 968/1000 images (committed 960)
+Extracted 972/1000 images (committed 960)
+Committed shard_000060: 16 images
+Extracted 976/1000 images (committed 976)
+Extracted 980/1000 images (committed 976)
+Extracted 984/1000 images (committed 976)
+Extracted 988/1000 images (committed 976)
+Committed shard_000061: 16 images
+Extracted 992/1000 images (committed 992)
+Extracted 996/1000 images (committed 992)
+Extracted 1000/1000 images (committed 992)
+Committed shard_000062: 8 images
+Extraction completed: 1000 images
+TIMING extraction_loop_s=93.27 new_images=1000 throughput_img_s=10.721
+TIMING profile_batches=250 dataloader_wait_s=1.52 forward_and_checks_s=17.62 gpu_to_cpu_s=19.05 shard_writes_s=50.09
+TIMING total_script_s=205.24
+Validated shard_000000.safetensors: 16 images
+Validated shard_000001.safetensors: 16 images
+Validated shard_000002.safetensors: 16 images
+Validated shard_000003.safetensors: 16 images
+Validated shard_000004.safetensors: 16 images
+Validated shard_000005.safetensors: 16 images
+Validated shard_000006.safetensors: 16 images
+Validated shard_000007.safetensors: 16 images
+Validated shard_000008.safetensors: 16 images
+Validated shard_000009.safetensors: 16 images
+Validated shard_000010.safetensors: 16 images
+Validated shard_000011.safetensors: 16 images
+Validated shard_000012.safetensors: 16 images
+Validated shard_000013.safetensors: 16 images
+Validated shard_000014.safetensors: 16 images
+Validated shard_000015.safetensors: 16 images
+Validated shard_000016.safetensors: 16 images
+Validated shard_000017.safetensors: 16 images
+Validated shard_000018.safetensors: 16 images
+Validated shard_000019.safetensors: 16 images
+Validated shard_000020.safetensors: 16 images
+Validated shard_000021.safetensors: 16 images
+Validated shard_000022.safetensors: 16 images
+Validated shard_000023.safetensors: 16 images
+Validated shard_000024.safetensors: 16 images
+Validated shard_000025.safetensors: 16 images
+Validated shard_000026.safetensors: 16 images
+Validated shard_000027.safetensors: 16 images
+Validated shard_000028.safetensors: 16 images
+Validated shard_000029.safetensors: 16 images
+Validated shard_000030.safetensors: 16 images
+Validated shard_000031.safetensors: 16 images
+Validated shard_000032.safetensors: 16 images
+Validated shard_000033.safetensors: 16 images
+Validated shard_000034.safetensors: 16 images
+Validated shard_000035.safetensors: 16 images
+Validated shard_000036.safetensors: 16 images
+Validated shard_000037.safetensors: 16 images
+Validated shard_000038.safetensors: 16 images
+Validated shard_000039.safetensors: 16 images
+Validated shard_000040.safetensors: 16 images
+Validated shard_000041.safetensors: 16 images
+Validated shard_000042.safetensors: 16 images
+Validated shard_000043.safetensors: 16 images
+Validated shard_000044.safetensors: 16 images
+Validated shard_000045.safetensors: 16 images
+Validated shard_000046.safetensors: 16 images
+Validated shard_000047.safetensors: 16 images
+Validated shard_000048.safetensors: 16 images
+Validated shard_000049.safetensors: 16 images
+Validated shard_000050.safetensors: 16 images
+Validated shard_000051.safetensors: 16 images
+Validated shard_000052.safetensors: 16 images
+Validated shard_000053.safetensors: 16 images
+Validated shard_000054.safetensors: 16 images
+Validated shard_000055.safetensors: 16 images
+Validated shard_000056.safetensors: 16 images
+Validated shard_000057.safetensors: 16 images
+Validated shard_000058.safetensors: 16 images
+Validated shard_000059.safetensors: 16 images
+Validated shard_000060.safetensors: 16 images
+Validated shard_000061.safetensors: 16 images
+Validated shard_000062.safetensors: 8 images
+Validated 1000/1000 images
+Validation passed
+TIMING validation_s=46
