@@ -1,0 +1,61 @@
+train: 51828 relations, 188 shards; inverse-direction records=49861
+val: 17756 relations, 63 shards; inverse-direction records=17022
+test: 17121 relations, 63 shards; inverse-direction records=16390
+Relation class distribution: {
+  "train": {
+    "to the right of": 24640,
+    "on": 981,
+    "to the left of": 24640,
+    "near": 686,
+    "behind": 317,
+    "in front of": 312,
+    "in": 252
+  },
+  "val": {
+    "to the left of": 8385,
+    "to the right of": 8385,
+    "in front of": 133,
+    "behind": 132,
+    "on": 374,
+    "near": 249,
+    "in": 98
+  },
+  "test": {
+    "to the right of": 8092,
+    "to the left of": 8092,
+    "near": 292,
+    "behind": 111,
+    "on": 317,
+    "in front of": 111,
+    "in": 106
+  }
+}
+         union    L0: epoch= 18 val_macro_f1=0.1055 test_macro_f1=0.1180
+union_geometry    L0: epoch= 40 val_macro_f1=0.3464 test_macro_f1=0.3524
+         union    L1: epoch= 28 val_macro_f1=0.1207 test_macro_f1=0.1216
+union_geometry    L1: epoch= 27 val_macro_f1=0.3476 test_macro_f1=0.3367
+         union    L2: epoch= 48 val_macro_f1=0.1250 test_macro_f1=0.1303
+union_geometry    L2: epoch= 43 val_macro_f1=0.3482 test_macro_f1=0.3369
+         union    L3: epoch= 29 val_macro_f1=0.1291 test_macro_f1=0.1346
+union_geometry    L3: epoch= 50 val_macro_f1=0.3543 test_macro_f1=0.3607
+         union    L4: epoch= 40 val_macro_f1=0.1368 test_macro_f1=0.1370
+union_geometry    L4: epoch= 25 val_macro_f1=0.3433 test_macro_f1=0.3537
+         union    L5: epoch= 64 val_macro_f1=0.1447 test_macro_f1=0.1449
+union_geometry    L5: epoch= 29 val_macro_f1=0.3468 test_macro_f1=0.3551
+         union    L6: epoch= 52 val_macro_f1=0.1474 test_macro_f1=0.1491
+union_geometry    L6: epoch= 30 val_macro_f1=0.3586 test_macro_f1=0.3497
+         union    L7: epoch= 63 val_macro_f1=0.1496 test_macro_f1=0.1604
+union_geometry    L7: epoch= 58 val_macro_f1=0.3673 test_macro_f1=0.3679
+         union    L8: epoch= 43 val_macro_f1=0.1528 test_macro_f1=0.1467
+union_geometry    L8: epoch= 52 val_macro_f1=0.3775 test_macro_f1=0.3535
+         union    L9: epoch= 30 val_macro_f1=0.1429 test_macro_f1=0.1433
+union_geometry    L9: epoch= 22 val_macro_f1=0.3586 test_macro_f1=0.3476
+         union   L10: epoch= 47 val_macro_f1=0.1461 test_macro_f1=0.1552
+union_geometry   L10: epoch= 76 val_macro_f1=0.3603 test_macro_f1=0.3732
+         union   L11: epoch= 33 val_macro_f1=0.1476 test_macro_f1=0.1520
+union_geometry   L11: epoch= 44 val_macro_f1=0.3558 test_macro_f1=0.3607
+         union   L12: epoch= 37 val_macro_f1=0.1463 test_macro_f1=0.1437
+union_geometry   L12: epoch= 54 val_macro_f1=0.3576 test_macro_f1=0.3466
+         union Final: epoch= 42 val_macro_f1=0.1467 test_macro_f1=0.1484
+union_geometry Final: epoch= 40 val_macro_f1=0.3527 test_macro_f1=0.3448
+Completed: 28 relation probes
