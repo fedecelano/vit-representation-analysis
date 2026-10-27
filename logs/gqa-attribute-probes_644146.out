@@ -1,0 +1,72 @@
+train: 24982 regional objects, 188 shards
+val: 8335 regional objects, 63 shards
+test: 8215 regional objects, 63 shards
+  color/train: 6884 labeled objects; class counts={'black': 1219, 'blond': 63, 'blue': 662, 'brown': 719, 'gray': 467, 'green': 964, 'orange': 140, 'pink': 153, 'purple': 67, 'red': 420, 'silver': 74, 'tan': 59, 'white': 1610, 'yellow': 267}
+  color/val: 2380 labeled objects; class counts={'black': 421, 'blond': 26, 'blue': 233, 'brown': 264, 'gray': 149, 'green': 379, 'orange': 56, 'pink': 51, 'purple': 21, 'red': 174, 'silver': 19, 'tan': 28, 'white': 490, 'yellow': 69}
+  color/test: 2303 labeled objects; class counts={'black': 419, 'blond': 27, 'blue': 214, 'brown': 253, 'gray': 144, 'green': 334, 'orange': 46, 'pink': 39, 'purple': 30, 'red': 148, 'silver': 33, 'tan': 23, 'white': 506, 'yellow': 87}
+      color    L0: epoch=  3 val_macro_f1=0.2208 test_macro_f1=0.1857
+      color    L1: epoch= 32 val_macro_f1=0.3145 test_macro_f1=0.2980
+      color    L2: epoch= 30 val_macro_f1=0.3721 test_macro_f1=0.3410
+      color    L3: epoch= 35 val_macro_f1=0.4031 test_macro_f1=0.3742
+      color    L4: epoch= 18 val_macro_f1=0.4214 test_macro_f1=0.4176
+      color    L5: epoch= 19 val_macro_f1=0.4581 test_macro_f1=0.4061
+      color    L6: epoch= 10 val_macro_f1=0.4664 test_macro_f1=0.4195
+      color    L7: epoch= 27 val_macro_f1=0.4800 test_macro_f1=0.4382
+      color    L8: epoch= 14 val_macro_f1=0.4831 test_macro_f1=0.4409
+      color    L9: epoch= 24 val_macro_f1=0.4671 test_macro_f1=0.4841
+      color   L10: epoch= 29 val_macro_f1=0.4686 test_macro_f1=0.4961
+      color   L11: epoch= 14 val_macro_f1=0.4579 test_macro_f1=0.4263
+      color   L12: epoch= 11 val_macro_f1=0.4265 test_macro_f1=0.3948
+      color Final: epoch= 15 val_macro_f1=0.4245 test_macro_f1=0.4070
+  material/train: 896 labeled objects; class counts={'brick': 99, 'concrete': 32, 'glass': 157, 'metal': 188, 'plastic': 69, 'wood': 351}
+  material/val: 289 labeled objects; class counts={'brick': 31, 'concrete': 22, 'glass': 41, 'metal': 54, 'plastic': 24, 'wood': 117}
+  material/test: 302 labeled objects; class counts={'brick': 47, 'concrete': 15, 'glass': 49, 'metal': 61, 'plastic': 23, 'wood': 107}
+   material    L0: epoch=  8 val_macro_f1=0.2347 test_macro_f1=0.2207
+   material    L1: epoch= 44 val_macro_f1=0.3433 test_macro_f1=0.3421
+   material    L2: epoch= 21 val_macro_f1=0.3576 test_macro_f1=0.4234
+   material    L3: epoch= 40 val_macro_f1=0.4297 test_macro_f1=0.4292
+   material    L4: epoch= 35 val_macro_f1=0.4788 test_macro_f1=0.4973
+   material    L5: epoch= 18 val_macro_f1=0.4918 test_macro_f1=0.5846
+   material    L6: epoch= 21 val_macro_f1=0.5397 test_macro_f1=0.6381
+   material    L7: epoch= 32 val_macro_f1=0.6231 test_macro_f1=0.6759
+   material    L8: epoch= 51 val_macro_f1=0.6692 test_macro_f1=0.6837
+   material    L9: epoch= 38 val_macro_f1=0.6816 test_macro_f1=0.6617
+   material   L10: epoch= 24 val_macro_f1=0.7264 test_macro_f1=0.7112
+   material   L11: epoch= 27 val_macro_f1=0.7428 test_macro_f1=0.7507
+   material   L12: epoch= 16 val_macro_f1=0.7086 test_macro_f1=0.7238
+   material Final: epoch= 21 val_macro_f1=0.6902 test_macro_f1=0.7297
+  dimensions/train: 1310 labeled objects; class counts={'large': 431, 'long': 199, 'short': 112, 'small': 335, 'tall': 233}
+  dimensions/val: 418 labeled objects; class counts={'large': 137, 'long': 75, 'short': 40, 'small': 82, 'tall': 84}
+  dimensions/test: 440 labeled objects; class counts={'large': 141, 'long': 86, 'short': 39, 'small': 102, 'tall': 72}
+ dimensions    L0: epoch=  6 val_macro_f1=0.2414 test_macro_f1=0.2576
+ dimensions    L1: epoch= 17 val_macro_f1=0.3498 test_macro_f1=0.3372
+ dimensions    L2: epoch= 36 val_macro_f1=0.4353 test_macro_f1=0.3821
+ dimensions    L3: epoch=  8 val_macro_f1=0.4395 test_macro_f1=0.4006
+ dimensions    L4: epoch= 21 val_macro_f1=0.4800 test_macro_f1=0.4172
+ dimensions    L5: epoch= 17 val_macro_f1=0.5381 test_macro_f1=0.4571
+ dimensions    L6: epoch= 16 val_macro_f1=0.5637 test_macro_f1=0.4741
+ dimensions    L7: epoch= 12 val_macro_f1=0.5724 test_macro_f1=0.4917
+ dimensions    L8: epoch=  9 val_macro_f1=0.5954 test_macro_f1=0.4897
+ dimensions    L9: epoch= 12 val_macro_f1=0.5894 test_macro_f1=0.5312
+ dimensions   L10: epoch= 20 val_macro_f1=0.5843 test_macro_f1=0.5607
+ dimensions   L11: epoch= 35 val_macro_f1=0.6238 test_macro_f1=0.5731
+ dimensions   L12: epoch=  8 val_macro_f1=0.5864 test_macro_f1=0.5299
+ dimensions Final: epoch= 36 val_macro_f1=0.5991 test_macro_f1=0.5695
+  action/train: 596 labeled objects; class counts={'flying': 49, 'parked': 129, 'sitting': 109, 'smiling': 38, 'standing': 169, 'walking': 102}
+  action/val: 227 labeled objects; class counts={'flying': 18, 'parked': 42, 'sitting': 45, 'smiling': 16, 'standing': 61, 'walking': 45}
+  action/test: 214 labeled objects; class counts={'flying': 11, 'parked': 47, 'sitting': 39, 'smiling': 21, 'standing': 59, 'walking': 37}
+     action    L0: epoch=  8 val_macro_f1=0.2688 test_macro_f1=0.2002
+     action    L1: epoch= 20 val_macro_f1=0.4086 test_macro_f1=0.3596
+     action    L2: epoch= 14 val_macro_f1=0.5009 test_macro_f1=0.4229
+     action    L3: epoch= 21 val_macro_f1=0.5348 test_macro_f1=0.4556
+     action    L4: epoch= 16 val_macro_f1=0.5379 test_macro_f1=0.4875
+     action    L5: epoch= 31 val_macro_f1=0.6321 test_macro_f1=0.5665
+     action    L6: epoch= 25 val_macro_f1=0.6376 test_macro_f1=0.6514
+     action    L7: epoch= 24 val_macro_f1=0.6893 test_macro_f1=0.6450
+     action    L8: epoch= 17 val_macro_f1=0.6808 test_macro_f1=0.6463
+     action    L9: epoch= 51 val_macro_f1=0.6860 test_macro_f1=0.6718
+     action   L10: epoch= 45 val_macro_f1=0.7163 test_macro_f1=0.6984
+     action   L11: epoch=  8 val_macro_f1=0.7380 test_macro_f1=0.7031
+     action   L12: epoch= 24 val_macro_f1=0.7292 test_macro_f1=0.7179
+     action Final: epoch= 32 val_macro_f1=0.7299 test_macro_f1=0.6990
+Completed: 56 attribute probes across 4 families
