@@ -128,12 +128,57 @@ def main():
         ax.set_xticks(range(7),names_short,rotation=40,ha='right',fontsize=8)
         ax.set_yticks(range(7),names_short,fontsize=8)
         ax.set_xlabel('Predicted');ax.set_ylabel('True')
-        for i in range(7):
-            for j in range(7):
-                ax.text(j,i,f'{cm[i,j]:.2f}',va='center',ha='center',fontsize=7,color='white' if cm[i,j]>.58 else '#1f2937')
     fig.colorbar(im,ax=list(axes.flat),shrink=.7,label='Row-normalized fraction')
     fig.suptitle('Confusion matrices on test (validation-selected checkpoints)')
     fig.savefig(out/'relation_confusion_matrices_test.png',dpi=180,bbox_inches='tight');plt.close(fig)
-    print(f'Wrote 4 PNG and 3 CSV to {out}')
+    # 5: ordered visual representations, class-wise F1 across layers (validation + test).
+    variant = 'subject_object_union'
+    fig, axes = plt.subplots(1, 2, figsize=(16, 5.8), sharey=True)
+    cmap = plt.get_cmap('tab10')
+    xx = np.arange(len(LAYERS))
+    for ax, split, title in zip(axes, ('val', 'test'), ('Validation', 'Test')):
+        for idx, cls in enumerate(CLASSES):
+            values = [all_results[variant][layer][split]['per_class'][cls]['f1']
+                      for layer in LAYERS]
+            ax.plot(xx, values, color=cmap(idx), marker='o', markersize=3,
+                    linewidth=1.8, label=cls)
+        ax.set_xticks(xx, LAYERS, rotation=45)
+        ax.set_ylim(0, 1)
+        ax.set_xlabel('DINOv2 representation')
+        ax.set_title(title)
+        ax.grid(axis='y', linestyle='--', alpha=.25)
+        ax.spines[['top', 'right']].set_visible(False)
+    axes[0].set_ylabel('Per-class F1-score')
+    handles, labels = axes[0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc='lower center', ncol=4, frameon=False, fontsize=9)
+    fig.suptitle('Subject + Object + Union: per-relation F1 across layers')
+    fig.subplots_adjust(bottom=.26, top=.87, wspace=.12)
+    fig.savefig(out/'relation_ordered_per_class_f1_val_test.png', dpi=200,
+                bbox_inches='tight')
+    plt.close(fig)
+
+    # 6: layer-wise F1 heatmaps for the three representation-dependent variants.
+    visual_variants = ('union', 'union_geometry', 'subject_object_union')
+    fig, axes = plt.subplots(3, 1, figsize=(14, 10.5), sharex=True)
+    for ax, variant in zip(axes, visual_variants):
+        values = np.asarray([
+            [all_results[variant][layer]['test']['per_class'][cls]['f1']
+             for layer in LAYERS]
+            for cls in CLASSES
+        ], dtype=float)
+        im = ax.imshow(values, cmap='viridis', vmin=0, vmax=1, aspect='auto')
+        ax.set_yticks(np.arange(len(CLASSES)), CLASSES)
+        ax.set_ylabel('True relation')
+        ax.set_title(selected[variant]['name'])
+        ax.tick_params(length=0)
+    axes[-1].set_xticks(np.arange(len(LAYERS)), LAYERS)
+    axes[-1].set_xlabel('DINOv2 representation')
+    fig.colorbar(im, ax=list(axes), shrink=.78, label='Test F1-score', pad=.02)
+    fig.suptitle('Relation probing: per-class F1 across layers (test)')
+    fig.subplots_adjust(left=.19, right=.86, top=.91, bottom=.08, hspace=.26)
+    fig.savefig(out/'relation_per_class_f1_across_layers_test.png', dpi=200,
+                bbox_inches='tight')
+    plt.close(fig)
+    print(f'Wrote 6 PNG and 3 CSV to {out}')
 
 if __name__=='__main__':main()

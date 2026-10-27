@@ -20,11 +20,13 @@ CATEGORIES = [
     'urban_infrastructure', 'vegetation', 'vehicle', 'vehicle_part', 'wearable',
 ]
 
+
 def save_csv(path, records, columns):
     with path.open('w', newline='', encoding='utf-8') as f:
         writer = csv.DictWriter(f, fieldnames=columns)
         writer.writeheader()
         writer.writerows(records)
+
 
 def load_metrics(root):
     output = {}
@@ -48,13 +50,13 @@ def load_metrics(root):
             if not np.isclose(np.trace(cm) / cm.sum(), values['accuracy'], atol=1e-8):
                 raise ValueError(f'Accuracy mismatch in {path} ({split})')
         output[layer] = item
-    # All probes use the same instances, so support must be identical across layers.
     for split in ('val', 'test'):
         reference = [output['L0'][split]['per_class'][c]['support'] for c in CATEGORIES]
         for layer in LAYERS[1:]:
             if [output[layer][split]['per_class'][c]['support'] for c in CATEGORIES] != reference:
                 raise ValueError(f'{split} category supports differ across layers')
     return output
+
 
 def make_plot(metrics, out):
     xs = np.arange(len(LAYERS))
@@ -70,8 +72,9 @@ def make_plot(metrics, out):
     fig.savefig(out / 'macro_f1_by_layer.png', dpi=180)
     plt.close(fig)
 
+
 def selected_categories_plot(metrics, out):
-    """Test F1 for five representative categories, as in the requested example."""
+    """Validation and test F1 by layer, with a single legend for both panels."""
     selected = [
         ('vegetation', 'Vegetation'),
         ('vehicle_part', 'Vehicle part'),
@@ -80,23 +83,33 @@ def selected_categories_plot(metrics, out):
         ('sports_equipment', 'Sports equipment'),
     ]
     xs = np.arange(len(LAYERS))
-    fig, ax = plt.subplots(figsize=(11, 5.8))
-    for category, label in selected:
-        ys = [metrics[layer]['test']['per_class'][category]['f1'] for layer in LAYERS]
-        ax.plot(xs, ys, marker='o', markersize=4.5, linewidth=2, label=label)
-    ax.set(
-        xticks=xs, xticklabels=LAYERS, ylim=(0, 1),
-        yticks=np.arange(0, 1.01, 0.25),
-        xlabel='DINOv2 representation', ylabel='Test F1-score',
-        title='Object probing: per-category F1 across layers',
-    )
-    ax.grid(axis='y', linestyle='--', alpha=0.25)
-    ax.spines[['top', 'right']].set_visible(False)
-    ax.legend(loc='upper center', bbox_to_anchor=(0.5, -0.15),
-              ncol=3, frameon=False)
-    fig.subplots_adjust(bottom=0.24)
-    fig.savefig(out / 'selected_categories_f1_test.png', dpi=200, bbox_inches='tight')
+    fig, axes = plt.subplots(1, 2, figsize=(17, 6), sharey=True)
+    handles = []
+    labels = []
+
+    for ax, (split, split_title) in zip(axes, [('val', 'Validation'), ('test', 'Test')]):
+        for category, label in selected:
+            ys = [metrics[layer][split]['per_class'][category]['f1'] for layer in LAYERS]
+            line, = ax.plot(xs, ys, marker='o', markersize=4.5, linewidth=2, label=label)
+            if split == 'val':
+                handles.append(line)
+                labels.append(label)
+        ax.set(
+            xticks=xs, xticklabels=LAYERS, ylim=(0, 1),
+            yticks=np.arange(0, 1.01, 0.25),
+            xlabel='DINOv2 representation', title=split_title,
+        )
+        ax.grid(axis='y', linestyle='--', alpha=0.25)
+        ax.spines[['top', 'right']].set_visible(False)
+
+    axes[0].set_ylabel('F1-score')
+    fig.suptitle('Object probing: per-category F1 across layers', fontsize=16)
+    fig.legend(handles, labels, loc='lower center', bbox_to_anchor=(0.5, 0.01),
+               ncol=5, frameon=False)
+    fig.subplots_adjust(left=0.055, right=0.99, top=0.88, bottom=0.19, wspace=0.12)
+    fig.savefig(out / 'selected_categories_f1_val_test.png', dpi=200, bbox_inches='tight')
     plt.close(fig)
+
 
 def confusion_plot(metrics, out, layer, split):
     cm = np.asarray(metrics[layer][split]['confusion_matrix'], dtype=np.float64)
@@ -113,6 +126,7 @@ def confusion_plot(metrics, out, layer, split):
     fig.tight_layout()
     fig.savefig(out / f'confusion_{layer}_{split}.png', dpi=180)
     plt.close(fig)
+
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
@@ -149,6 +163,7 @@ def main():
     print(f'Validation Macro-F1: {metrics[best]["val"]["macro_f1"]:.4f}')
     print(f'Test Macro-F1 (descriptive): {metrics[best]["test"]["macro_f1"]:.4f}')
     print(f'Created figures and CSV reports in {dst}')
+
 
 if __name__ == '__main__':
     main()

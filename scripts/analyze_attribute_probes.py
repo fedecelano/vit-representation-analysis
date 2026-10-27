@@ -27,11 +27,11 @@ def write_csv(path, rows, fields):
 
 def read_all(root):
     out = {}
+    path = root / 'class_selection_audit.json'
+    if not path.is_file():
+        raise FileNotFoundError(path)
+    audit = json.loads(path.read_text(encoding='utf8'))
     for family in FAMILIES:
-        path = root / 'class_selection_audit.json'
-        if not path.is_file():
-            raise FileNotFoundError(path)
-        audit = json.loads(path.read_text(encoding='utf8'))
         classes = audit[family]['selected_classes']
         if len(classes) < 2 or len(classes) != len(set(classes)):
             raise ValueError(f'Invalid classes: {family}')
@@ -88,39 +88,50 @@ def global_plot(data, dest, best):
     plt.close(fig)
 
 
-def heatmap(data, family, dest):
-    classes = data[family]['classes']
-    z = np.asarray([[data[family]['layers'][layer]['test']['per_class'][cls]['f1'] for layer in LAYERS] for cls in classes])
-    fig, ax = plt.subplots(figsize=(11.7, max(3.8, .42 * len(classes) + 1.6)))
-    im = ax.imshow(z, vmin=0, vmax=1, cmap='viridis', aspect='auto')
-    ax.set(xticks=np.arange(len(LAYERS)), xticklabels=LAYERS,
-           yticks=np.arange(len(classes)), yticklabels=classes,
-           xlabel='DINOv2 representation', ylabel='Attribute value',
-           title=f'{family.title()} — test F1 per value and layer')
-    ax.tick_params(length=0)
-    fig.colorbar(im, ax=ax, label='F1-score', fraction=.03, pad=.02)
-    fig.tight_layout()
-    fig.savefig(dest / f'{family}_per_class_f1_test.png', dpi=190)
+def combined_heatmap(data, dest):
+    """One 2x2 figure with all four families and one shared F1 color scale."""
+    fig, axes = plt.subplots(2, 2, figsize=(19, 11), constrained_layout=True)
+    fig.suptitle('Attribute probing: per-class test F1 across DINOv2 layers', fontsize=17, fontweight='bold')
+    im = None
+    for ax, family in zip(axes.flat, FAMILIES):
+        classes = data[family]['classes']
+        z = np.asarray([
+            [data[family]['layers'][layer]['test']['per_class'][cls]['f1'] for layer in LAYERS]
+            for cls in classes
+        ], dtype=float)
+        im = ax.imshow(z, vmin=0, vmax=1, cmap='viridis', aspect='auto')
+        ax.set(xticks=np.arange(len(LAYERS)), xticklabels=LAYERS,
+               yticks=np.arange(len(classes)), yticklabels=classes,
+               xlabel='DINOv2 representation', ylabel='Attribute value',
+               title=family.title())
+        ax.tick_params(length=0, axis='x', labelrotation=45)
+        plt.setp(ax.get_xticklabels(), ha='right', rotation_mode='anchor')
+    fig.colorbar(im, ax=axes.ravel().tolist(), location='right', fraction=.018, pad=.015, label='Test F1-score')
+    fig.savefig(dest / 'attribute_per_class_f1_test.png', dpi=200, bbox_inches='tight')
     plt.close(fig)
 
 
-def confusion(data, family, layer, dest):
-    classes = data[family]['classes']
-    matrix = np.asarray(data[family]['layers'][layer]['test']['confusion_matrix'], dtype=float)
-    denom = matrix.sum(axis=1, keepdims=True)
-    norm = np.divide(matrix, denom, out=np.zeros_like(matrix), where=denom > 0)
-    side = max(5.8, .62 * len(classes) + 2.2)
-    fig, ax = plt.subplots(figsize=(side, side))
-    im = ax.imshow(norm, vmin=0, vmax=1, cmap='Blues')
-    ax.set(xticks=np.arange(len(classes)), xticklabels=classes,
-           yticks=np.arange(len(classes)), yticklabels=classes,
-           xlabel='Predicted value', ylabel='True value',
-           title=f'{family.title()} — {layer} test confusion matrix (row-normalized)')
-    plt.setp(ax.get_xticklabels(), rotation=55, ha='right', rotation_mode='anchor')
-    ax.tick_params(length=0)
-    fig.colorbar(im, ax=ax, label='Fraction within true class', fraction=.046, pad=.04)
-    fig.tight_layout()
-    fig.savefig(dest / f'{family}_confusion_{layer}_test.png', dpi=190)
+def combined_confusion(data, best, dest):
+    """One 2x2 figure of validation-selected test confusion matrices."""
+    fig, axes = plt.subplots(2, 2, figsize=(19, 15), constrained_layout=True)
+    fig.suptitle('Attribute probing: test confusion matrices (row-normalized)', fontsize=17, fontweight='bold')
+    im = None
+    for ax, family in zip(axes.flat, FAMILIES):
+        classes = data[family]['classes']
+        layer = best[family]
+        matrix = np.asarray(data[family]['layers'][layer]['test']['confusion_matrix'], dtype=float)
+        denom = matrix.sum(axis=1, keepdims=True)
+        norm = np.divide(matrix, denom, out=np.zeros_like(matrix), where=denom > 0)
+        im = ax.imshow(norm, vmin=0, vmax=1, cmap='Blues', interpolation='nearest')
+        ax.set(xticks=np.arange(len(classes)), xticklabels=classes,
+               yticks=np.arange(len(classes)), yticklabels=classes,
+               xlabel='Predicted value', ylabel='True value',
+               title=f'{family.title()} — {layer}')
+        plt.setp(ax.get_xticklabels(), rotation=55, ha='right', rotation_mode='anchor')
+        ax.tick_params(length=0)
+    fig.colorbar(im, ax=axes.ravel().tolist(), location='right', fraction=.018, pad=.015,
+                 label='Fraction within true class')
+    fig.savefig(dest / 'attribute_confusion_matrices_test.png', dpi=200, bbox_inches='tight')
     plt.close(fig)
 
 
@@ -152,15 +163,15 @@ def main():
     write_csv(dst / 'per_class_metrics.csv', per_class,
               ['family', 'layer', 'split', 'value', 'precision', 'recall', 'f1', 'support'])
     global_plot(dataset, dst, best)
+    combined_heatmap(dataset, dst)
+    combined_confusion(dataset, best, dst)
     for family in FAMILIES:
-        heatmap(dataset, family, dst)
-        confusion(dataset, family, best[family], dst)
         m = dataset[family]['layers'][best[family]]
         print(f'{family:11s} {len(dataset[family]["classes"]):2d} classes; '
               f'best val layer {best[family]:5s}; '
               f'val F1={m["val"]["macro_f1"]:.4f}; '
               f'test F1={m["test"]["macro_f1"]:.4f}')
-    print(f'Written 9 PNG images and 2 CSV files to {dst}')
+    print(f'Written 3 PNG images and 2 CSV files to {dst}')
 
 
 if __name__ == '__main__':
