@@ -1,0 +1,7 @@
+Processed 1/6: image=1069 object=4286038 (person)
+Processed 2/6: image=107903 object=4389765 (building_part)
+Processed 3/6: image=1159303 object=4579851 (building)
+Processed 4/6: image=1159455 object=4151034 (furniture)
+Processed 5/6: image=1159480 object=4044414 (sports_equipment)
+Processed 6/6: image=1159529 object=1039895 (urban_infrastructure)
+Wrote 12 PNG and attention_manifest.json to /home/s3994406/thesis/outputs/gqa_probing_5k/attention_qualitative_test_seed42

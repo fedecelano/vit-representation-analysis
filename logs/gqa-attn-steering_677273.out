@@ -1,0 +1,13 @@
+Image 1: 1069 | objects=17 relations=22
+Image 2: 107903 | objects=5 relations=6
+Image 3: 1159303 | objects=6 relations=5
+Image 4: 1159455 | objects=4 relations=0
+Image 5: 1159480 | objects=4 relations=6
+Image 6: 1159529 | objects=11 relations=34
+Image 7: 1159603 | objects=1 relations=0
+Image 8: 1159696 | objects=8 relations=6
+Image 9: 1159721 | objects=1 relations=0
+Image 10: 1160078 | objects=2 relations=2
+Processed or reused 10 eligible images.
+Analyzed 10 images; 59 objects; 81 directed relations.
+Final deliverables: /home/s3994406/thesis/outputs/gqa_probing_5k/attention_for_steering_test/01_object_attention.png, 02_head_layer_heatmap.png, 03_object_relation_comparison.png, attention_summary.csv, class_support.csv

@@ -1,0 +1,64 @@
+=== JOB START ===
+Thu Nov  5 04:10:12 PM CET 2026
+hpc-node07
+Python: /home/s3994406/thesis/venvs/steervit/bin/python
+Python 3.10.7
+=== GPU ===
+Thu Nov  5 16:10:12 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 615.71.10              KMD Version: 615.71.10     CUDA UMD Version: 13.4     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40                     On  |   00000000:17:00.0 Off |                    0 |
+| N/A   30C    P8             34W /  300W |       3MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA L40                     On  |   00000000:65:00.0 Off |                    0 |
+| N/A   61C    P0            100W /  300W |   45294MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA L40                     On  |   00000000:CA:00.0 Off |                    0 |
+| N/A   48C    P0            107W /  300W |   33227MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   3  NVIDIA L40                     On  |   00000000:E3:00.0 Off |                    0 |
+| N/A   30C    P8             35W /  300W |       3MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    1   N/A  N/A          288292      C   .../.conda/envs/omega/bin/python      13328MiB |
+|    1   N/A  N/A          289076      C   ...ents/runtime/qwen3/bin/python      31952MiB |
+|    2   N/A  N/A          289076      C   ...ents/runtime/qwen3/bin/python      33216MiB |
++-----------------------------------------------------------------------------------------+
+=== START ATTENTION ANALYSIS ===
+Image 11: 1160151 | objects=13 relations=28
+Image 12: 1160254 | objects=26 relations=186
+Image 13: 1262 | objects=3 relations=0
+Image 14: 1324 | objects=13 relations=26
+Image 15: 1486 | objects=11 relations=18
+Image 16: 1498 | objects=15 relations=59
+Image 17: 150295 | objects=9 relations=6
+Image 18: 1591988 | objects=10 relations=4
+Image 19: 1592026 | objects=4 relations=0
+Image 20: 1592059 | objects=13 relations=23
+Image 21: 1592280 | objects=13 relations=18
+Image 22: 1592308 | objects=7 relations=8
+Image 23: 1592345 | objects=6 relations=0
+Image 24: 1592615 | objects=2 relations=0
+Image 25: 1592829 | objects=7 relations=14
+Image 26: 1592883 | objects=15 relations=96
+Image 27: 1592951 | objects=2 relations=0
+Image 28: 1593016 | objects=20 relations=34
+Image 29: 1593080 | objects=23 relations=104
+Image 30: 1593113 | objects=10 relations=66
+Processed or reused 30 eligible images.
+Analyzed 30 images; 281 objects; 771 directed relations.
+Final deliverables: /home/s3994406/thesis/outputs/gqa_probing_5k/attention_for_steering_test/01_object_attention.png, 02_head_layer_heatmap.png, 03_object_relation_comparison.png, attention_summary.csv, class_support.csv
