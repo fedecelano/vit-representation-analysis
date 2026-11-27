@@ -1,6 +1,0 @@
-NODE: hpc-node07
-Thu Nov  5 02:58:05 PM CET 2026
-Importing torch...
-Torch: 2.14.1+cu130
-Import time: 158.01985500999945
-CUDA available: True

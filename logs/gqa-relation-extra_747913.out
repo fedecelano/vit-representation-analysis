@@ -1,0 +1,19 @@
+train: 94066 relation rows; 36390 regional objects; 188 shards
+val: 35610 relation rows; 13103 regional objects; 63 shards
+test: 30132 relation rows; 11813 regional objects; 63 shards
+        geometry_only Geometry: epoch= 15 val_macro_f1=0.4125 test_macro_f1=0.4048
+ subject_object_union       L0: epoch= 19 val_macro_f1=0.2679 test_macro_f1=0.2702
+ subject_object_union       L1: epoch=  9 val_macro_f1=0.2869 test_macro_f1=0.2791
+ subject_object_union       L2: epoch=  6 val_macro_f1=0.2915 test_macro_f1=0.2836
+ subject_object_union       L3: epoch= 17 val_macro_f1=0.2996 test_macro_f1=0.2915
+ subject_object_union       L4: epoch=  4 val_macro_f1=0.3108 test_macro_f1=0.3064
+ subject_object_union       L5: epoch=  9 val_macro_f1=0.3191 test_macro_f1=0.3099
+ subject_object_union       L6: epoch=  7 val_macro_f1=0.3297 test_macro_f1=0.3215
+ subject_object_union       L7: epoch= 28 val_macro_f1=0.3433 test_macro_f1=0.3269
+ subject_object_union       L8: epoch=  4 val_macro_f1=0.3384 test_macro_f1=0.3325
+ subject_object_union       L9: epoch= 29 val_macro_f1=0.3495 test_macro_f1=0.3365
+ subject_object_union      L10: epoch= 34 val_macro_f1=0.3411 test_macro_f1=0.3367
+ subject_object_union      L11: epoch= 13 val_macro_f1=0.3440 test_macro_f1=0.3296
+ subject_object_union      L12: epoch= 55 val_macro_f1=0.3366 test_macro_f1=0.3318
+ subject_object_union    Final: epoch= 19 val_macro_f1=0.3345 test_macro_f1=0.3325
+Completed 15 probes (1 geometry-only, 14 ordered visual triplet)

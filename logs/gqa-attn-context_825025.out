@@ -1,0 +1,45 @@
+=== JOB START ===
+Wed Nov 25 01:43:48 PM CET 2026
+hpc-node07
+Python: /home/s3994406/thesis/venvs/steervit/bin/python
+Python 3.10.7
+=== GPU ===
+Wed Nov 25 13:43:48 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 615.71.10              KMD Version: 615.71.10     CUDA UMD Version: 13.4     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L40                     On  |   00000000:17:00.0 Off |                    0 |
+| N/A   40C    P8             66W /  300W |       0MiB /  46068MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA L40                     On  |   00000000:65:00.0 Off |                    0 |
+| N/A   58C    P0            147W /  300W |    3259MiB /  46068MiB |     31%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA L40                     On  |   00000000:CA:00.0 Off |                    0 |
+| N/A   58C    P0            143W /  300W |    2933MiB /  46068MiB |     27%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   3  NVIDIA L40                     On  |   00000000:E3:00.0 Off |                    0 |
+| N/A   57C    P0            132W /  300W |    3247MiB /  46068MiB |     21%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    1   N/A  N/A          721725      C   python                                 3250MiB |
+|    2   N/A  N/A          701537      C   ...duction/.conda-env/bin/python       2924MiB |
+|    3   N/A  N/A          721760      C   python                                 3238MiB |
++-----------------------------------------------------------------------------------------+
+=== EXPERIMENT CONFIGURATION ===
+Max images: 0
+Output directory: /home/s3994406/thesis/outputs/gqa_probing/concentric_attention_analysis
+Ring radii (patches): 1 3 6
+=== START CONCENTRIC ATTENTION ANALYSIS ===

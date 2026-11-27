@@ -1,0 +1,18 @@
+train: 36390 objects, 188 shards
+val: 13103 objects, 63 shards
+test: 11813 objects, 63 shards
+   L0: epoch=  3  val_macro_f1=0.1542  test_macro_f1=0.1547
+   L1: epoch= 10  val_macro_f1=0.3135  test_macro_f1=0.2989
+   L2: epoch= 16  val_macro_f1=0.3956  test_macro_f1=0.3855
+   L3: epoch= 24  val_macro_f1=0.4537  test_macro_f1=0.4467
+   L4: epoch= 33  val_macro_f1=0.5167  test_macro_f1=0.5236
+   L5: epoch= 13  val_macro_f1=0.5683  test_macro_f1=0.5825
+   L6: epoch= 17  val_macro_f1=0.6280  test_macro_f1=0.6419
+   L7: epoch= 14  val_macro_f1=0.6622  test_macro_f1=0.6805
+   L8: epoch= 11  val_macro_f1=0.6971  test_macro_f1=0.7014
+   L9: epoch= 14  val_macro_f1=0.7211  test_macro_f1=0.7317
+  L10: epoch= 16  val_macro_f1=0.7467  test_macro_f1=0.7475
+  L11: epoch= 11  val_macro_f1=0.7566  test_macro_f1=0.7562
+  L12: epoch= 15  val_macro_f1=0.7507  test_macro_f1=0.7547
+Final: epoch= 14  val_macro_f1=0.7535  test_macro_f1=0.7558
+Completed: 14 independently trained object linear probes
