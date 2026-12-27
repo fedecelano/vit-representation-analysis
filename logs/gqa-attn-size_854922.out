@@ -1,0 +1,65 @@
+=== JOB START ===
+Fri Nov 27 02:49:50 PM CET 2026
+hpc-node31
+Python 3.10.7
+Fri Nov 27 14:49:50 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 615.71.10              KMD Version: 615.71.10     CUDA UMD Version: 13.4     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA RTX PRO 6000 Blac...    On  |   00000000:81:00.0 Off |                    0 |
+| N/A   77C    P0            544W /  600W |   91013MiB /  97887MiB |    100%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA RTX PRO 6000 Blac...    On  |   00000001:41:00.0 Off |                    0 |
+| N/A   30C    P8             32W /  600W |       3MiB /  97887MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA RTX PRO 6000 Blac...    On  |   00000001:C1:00.0 Off |                    0 |
+| N/A   76C    P0            498W /  600W |   55203MiB /  97887MiB |    100%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A          725360      C   ...cts/FDT/fdt-modern/bin/python      89888MiB |
+|    0   N/A  N/A          727845      C   python                                  552MiB |
+|    0   N/A  N/A          803447      C   python                                  552MiB |
+|    2   N/A  N/A         1587441      C   ...g/.conda/envs/main/bin/python      55192MiB |
++-----------------------------------------------------------------------------------------+
+Scheme: adaptive | Output: /home/s3994406/thesis/outputs/gqa_probing/concentric_attention_by_size_debug_10 | Max images: 10
+=== ENVIRONMENT DIAGNOSTICS ===
+hpc-node31
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+=== LIBFFI ===
+lrwxrwxrwx 1 root root    15 Apr  8  2024 /lib/x86_64-linux-gnu/libffi.so -> libffi.so.8.1.4
+lrwxrwxrwx 1 root root    15 Apr  8  2024 /lib/x86_64-linux-gnu/libffi.so.8 -> libffi.so.8.1.4
+-rw-r--r-- 1 root root 47672 Apr  8  2024 /lib/x86_64-linux-gnu/libffi.so.8.1.4
+=== LD_LIBRARY_PATH ===
+/deepstore/software/python/3.10.7/lib:/deepstore/software/python/3.10.7/lib:
+=== CTYPES DEPENDENCIES ===
+	linux-vdso.so.1 (0x00007fff90988000)
+	libffi.so.7 => not found
+	libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x000078656b856000)
+	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x000078656b851000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x000078656b600000)
+	/lib64/ld-linux-x86-64.so.2 (0x000078656b899000)
+=== CHECK CTYPES ===

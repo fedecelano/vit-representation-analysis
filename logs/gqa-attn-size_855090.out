@@ -1,0 +1,67 @@
+=== JOB START ===
+Fri Nov 27 03:19:09 PM CET 2026
+hpc-node31
+Python 3.10.7
+Fri Nov 27 15:19:09 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 615.71.10              KMD Version: 615.71.10     CUDA UMD Version: 13.4     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA RTX PRO 6000 Blac...    On  |   00000000:81:00.0 Off |                    0 |
+| N/A   77C    P0            477W /  600W |   91013MiB /  97887MiB |    100%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA RTX PRO 6000 Blac...    On  |   00000001:41:00.0 Off |                    0 |
+| N/A   30C    P8             35W /  600W |       3MiB /  97887MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA RTX PRO 6000 Blac...    On  |   00000001:C1:00.0 Off |                    0 |
+| N/A   78C    P0            495W /  600W |   55203MiB /  97887MiB |     88%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A          725360      C   ...cts/FDT/fdt-modern/bin/python      89888MiB |
+|    0   N/A  N/A          727845      C   python                                  552MiB |
+|    0   N/A  N/A          803447      C   python                                  552MiB |
+|    2   N/A  N/A         1587441      C   ...g/.conda/envs/main/bin/python      55192MiB |
++-----------------------------------------------------------------------------------------+
+Scheme: adaptive | Output: /home/s3994406/thesis/outputs/gqa_probing/concentric_attention_by_size_debug_10 | Max images: 10
+=== ENVIRONMENT DIAGNOSTICS ===
+=== CHECK LIBFFI ===
+-rw-r--r-- 1 s3994406 30103 43K Nov 27 14:52 /home/s3994406/thesis/libs/libffi.so.7
+	linux-vdso.so.1 (0x00007ffe7cbc2000)
+	libffi.so.7 => /home/s3994406/thesis/libs/libffi.so.7 (0x00007cc08d5c0000)
+	libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007cc08d59f000)
+	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007cc08d59a000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007cc08d200000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007cc08d5ee000)
+=== CHECK CTYPES ===
+ctypes OK
+=== CHECK PYTORCH ===
+PyTorch OK: 2.14.1+cu130
+=== CHECK CUDA ===
+CUDA available: True
+Image 1: 1159269 | objects=3
+Image 2: 1159380 | objects=2
+Image 3: 1159400 | objects=23
+Image 4: 1159693 | objects=11
+Image 5: 1159718 | objects=11
+Image 6: 1159745 | objects=16
+Image 7: 1159869 | objects=1
+Image 8: 1159889 | objects=20
+Image 9: 1159963 | objects=9
+Image 10: 1160236 | objects=13
+Processed or reused 10 eligible images.
+small: analyzed 8 images / 42 objects (10 cached images).
+medium: analyzed 8 images / 49 objects (10 cached images).
+large: analyzed 9 images / 18 objects (10 cached images).
+=== JOB COMPLETED ===
+Fri Nov 27 03:23:42 PM CET 2026

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/s3994406/thesis/code/vit-representation-analysis/scripts/attention_analysis/concentric_attention_by_size.py", line 421, in <module>
+    if __name__=='__main__': main()
+  File "/home/s3994406/thesis/code/vit-representation-analysis/scripts/attention_analysis/concentric_attention_by_size.py", line 391, in main
+    import torch
+  File "/home/s3994406/thesis/venvs/steervit/lib/python3.10/site-packages/torch/__init__.py", line 12, in <module>
+    import ctypes
+  File "/deepstore/software/python/3.10.7/lib/python3.10/ctypes/__init__.py", line 8, in <module>
+    from _ctypes import Union, Structure, Array
+ImportError: libffi.so.7: cannot open shared object file: No such file or directory
